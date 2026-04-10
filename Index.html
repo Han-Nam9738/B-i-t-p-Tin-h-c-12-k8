@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài tập Tin học - Nam 12A5</title>
+    <style>
+        :root {
+            --primary: #d35400;
+            --secondary: #2c3e50;
+            --light: #f4f7f6;
+            --text: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            background-color: var(--light);
+            color: var(--text);
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1493770348161-369560ae357d?q=80&w=1200&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .student-info {
+            background: rgba(255, 255, 255, 0.2);
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 10px;
+            margin-top: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            backdrop-filter: blur(5px);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 15px;
+        }
+
+        .food-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+            justify-content: center;
+        }
+
+        .food-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            width: 100%;
+            max-width: 450px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .food-card:hover { transform: translateY(-5px); }
+
+        .food-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .food-info { padding: 20px; }
+
+        .tag {
+            background: #e67e22;
+            color: white;
+            padding: 4px 12px;
+            border-radius: 5px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        h2 { margin: 0 0 10px 0; color: var(--secondary); font-size: 1.5rem; }
+        p { margin: 0; color: #555; font-size: 0.95rem; }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: var(--secondary);
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>TINH HOA MỸ VỊ THẾ GIỚI</h1>
+    <div class="student-info">
+        <p style="margin: 0; font-weight: bold;">Học sinh: Nguyễn Văn Nam</p>
+        <p style="margin: 0;">Lớp: 12A5</p>
+    </div>
+</header>
+
+<div class="container">
+    <div class="food-grid">
+        
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=800" alt="Sushi" class="food-image">
+            <div class="food-info">
+                <span class="tag">NHẬT BẢN</span>
+                <h2>Sushi Tinh Tế</h2>
+                <p>Sự kết hợp hoàn hảo giữa hải sản tươi và kỹ thuật nắm cơm đỉnh cao của các nghệ nhân xứ hoa anh đào.</p>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=800" alt="Pizza" class="food-image">
+            <div class="food-info">
+                <span class="tag">Ý</span>
+                <h2>Pizza Truyền Thống</h2>
+                <p>Hương vị chuẩn vùng Naples với lớp phô mai tan chảy và sốt cà chua đỏ mọng trên đế bánh nướng củi.</p>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1582878826629-29b7ad1cdc43?w=800" alt="Phở Việt Nam" class="food-image">
+            <div class="food-info">
+                <span class="tag">VIỆT NAM</span>
+                <h2>Phở Bò Hà Nội</h2>
+                <p>Nước dùng thanh khiết, thơm mùi quế hồi và gừng nướng, là niềm tự hào của ẩm thực Việt Nam trên bản đồ thế giới.</p>
+            </div>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800" alt="Tacos" class="food-image">
+            <div class="food-info">
+                <span class="tag">MEXICO</span>
+                <h2>Tacos Rực Rỡ</h2>
+                <p>Sự bùng nổ của các loại gia vị, thịt nướng thơm lừng hòa quyện cùng lớp bơ béo ngậy trong vỏ bánh ngô.</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>Sản phẩm thực hành môn Tin học</p>
+    <p>Thực hiện bởi: <b>Nam - Lớp 12A5</b></p>
+</footer>
+
+</body>
+</html>
